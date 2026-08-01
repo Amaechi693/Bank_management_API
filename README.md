@@ -1,6 +1,6 @@
 # Mini Bank API
 
-A simple FastAPI-based banking backend with authentication, account management, and money transfer support.
+A simple FastAPI based banking backend with authentication, account management, and money transfer support.
 
 ## Features
 
@@ -12,7 +12,7 @@ A simple FastAPI-based banking backend with authentication, account management, 
 
 ## Project Structure
 
-```text
+```
 app/
   main.py              # FastAPI application entrypoint
   database.py         # SQLAlchemy database setup
