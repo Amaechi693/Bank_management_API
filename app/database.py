@@ -6,7 +6,7 @@ from sqlalchemy.orm import declarative_base, sessionmaker
 
 load_dotenv()
 
-DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://postgres:password@localhost:5432/bank")
+DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://postgres:020607@localhost:5432/bank")
 
 engine = create_engine(DATABASE_URL)
 

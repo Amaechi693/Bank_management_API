@@ -7,7 +7,7 @@ from schemas.user import UserCreate, UserLogin
 from utils.security import hash_password, verify_password
 from utils.jwt import create_access_token
 
-router = APIRouter(prefix="/auth", tags=["Authentication"])
+router = APIRouter(tags=["Authentication"])
 
 
 @router.post("/register")

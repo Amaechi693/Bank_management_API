@@ -2,3 +2,5 @@
 _pyache_/
 *.py[cod]
 *$py.class
+venv/
+.env
